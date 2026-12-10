@@ -1,0 +1,10 @@
+# Persönliche Exporte und lokale Konfiguration nicht veröffentlichen
+StreamingHistory*.json
+Streaming_History*.json
+endsong*.json
+*.zip
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db

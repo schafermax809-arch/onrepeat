@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101210"><meta name="description" content="Dein persönliches Musik-Dashboard. Entdecke Top-Songs, Künstler und deinen Spotify-Hörverlauf mit OnRepeat.">
+  <title>OnRepeat — Deine Musik in Zahlen</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview" aria-label="OnRepeat Startseite"><span class="brand-icon">≋</span>onrepeat<span class="brand-dot">.</span></a>
+    <div class="nav-label">DEINE MUSIK</div>
+    <nav aria-label="Hauptnavigation">
+      <a href="#overview" data-nav="overview"><span data-icon="grid"></span>Übersicht</a>
+      <a href="#tracks" data-nav="tracks"><span data-icon="music"></span>Top-Songs</a>
+      <a href="#artists" data-nav="artists"><span data-icon="users"></span>Top-Künstler</a>
+      <a href="#history" data-nav="history"><span data-icon="clock"></span>Hörverlauf</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="import-card"><span data-icon="layers"></span><h3>Deine ganze Story.</h3><p>Importiere deinen Hörverlauf und entdecke mehr.</p><a href="#import">Daten importieren</a></div>
+      <a class="settings-link" href="#settings"><span data-icon="settings"></span>Einstellungen</a>
+      <div class="sidebar-footer">Made for your music.<br><span>Unabhängige App · Kein Spotify-Produkt</span></div>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="breadcrumb">Dein Musikuniversum <span>/</span> <b id="breadcrumb">Übersicht</b></span><div class="topbar-actions"><span class="mode-badge" id="modeBadge">Demo-Modus</span><button class="connect-button" data-action="connect"><span data-icon="spotify"></span><span id="connectLabel">Spotify verbinden</span></button></div></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="page-footer"><span>onrepeat<span class="brand-dot">.</span> <span class="muted">Jeder Song erzählt etwas über dich.</span></span><a href="#settings">Daten & Verbindung</a></footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
